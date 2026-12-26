@@ -1,0 +1,17 @@
+# 第三方 MCU SDK（CMSIS / STM32F1 HAL / GD32，约 66 MB）
+# 体积过大不入库，需要跑 examples/mcu 时按 README 自行放入本地
+/examples/mcu/sdk/
+
+# 构建输出
+/build/
+/build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
